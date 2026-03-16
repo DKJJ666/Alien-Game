@@ -1,0 +1,12 @@
+
+body {
+    background-image: url('imagens/camille-unknown-snow-story-01.gif');
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    text-align: center;
+    min-height: 100vh;
+    display: flex;
+    overflow-x: hidden;
+    margin: 0 auto;
+}
